@@ -299,9 +299,3 @@ Do not include account tokens, cookies, room secrets, or private messages in bug
 ## Responsible use
 
 Use this project only as a local companion and accessibility utility. Do not modify it to interfere with Pony Town services, bypass restrictions, automate gameplay, inspect hidden entities, impersonate users, or access information that other players did not voluntarily share.
-
-## License
-
-Add a `LICENSE` file to the repository and replace this section with the selected license terms.
-
-A standard open-source license permits commercial reuse. If commercial use must be prohibited, use a clearly written source-available license and do not label it as OSI-approved open source.
